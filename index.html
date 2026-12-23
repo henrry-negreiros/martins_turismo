@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Martins Turismo — Passageiros & Logística</title>
+  <title>Martins Turismo — Passageiros &amp; Logística</title>
   <meta name="description" content="Transporte de passageiros e logística completa de mercadorias, volumes e caixas entre São Raimundo Nonato, Toritama/Santa Cruz (Moda Center) e Fortaleza." />
 
   <!-- Google Analytics 4 (substitua G-XXXXXXXXXX pelo seu Measurement ID) -->
@@ -50,7 +50,6 @@
   <style>
     html { scroll-behavior: smooth; }
 
-    /* Hero cinematográfico com aurora animada */
     .hero-cinema {
       background-color: #041230;
       position: relative;
@@ -59,12 +58,8 @@
       0%, 100% { transform: translate(0, 0) scale(1); }
       50% { transform: translate(28px, -18px) scale(1.08); }
     }
-    .aurora-orb-1 {
-      animation: auroraFloat 11s ease-in-out infinite;
-    }
-    .aurora-orb-2 {
-      animation: auroraFloat 14s ease-in-out infinite reverse;
-    }
+    .aurora-orb-1 { animation: auroraFloat 11s ease-in-out infinite; }
+    .aurora-orb-2 { animation: auroraFloat 14s ease-in-out infinite reverse; }
 
     .grid-lines {
       background-image:
@@ -75,15 +70,13 @@
       -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent 100%);
     }
 
-    /* Glassmorphism de alto contraste */
     .glass-hero {
-      background: rgba(255, 255, 255, 0.07);
+      background: rgba(255, 255, 255, 0.08);
       backdrop-filter: blur(18px);
       -webkit-backdrop-filter: blur(18px);
-      border: 1px solid rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.18);
     }
 
-    /* Shimmer nos CTAs principais */
     .btn-shimmer {
       position: relative;
       overflow: hidden;
@@ -104,7 +97,6 @@
       100% { left: 160%; }
     }
 
-    /* Flutuação sutil nos selos */
     @keyframes floatSlow {
       0%, 100% { transform: translateY(0px); }
       50% { transform: translateY(-6px); }
@@ -112,7 +104,6 @@
     .float-slow { animation: floatSlow 5s ease-in-out infinite; }
     .float-delay { animation: floatSlow 6s ease-in-out infinite 1.2s; }
 
-    /* Reflexo especular do card 3D */
     .tilt-shine {
       background: radial-gradient(
         circle at var(--shine-x, 50%) var(--shine-y, 50%),
@@ -122,11 +113,8 @@
       opacity: 0;
       transition: opacity 220ms ease;
     }
-    [data-tilt]:hover .tilt-shine {
-      opacity: 1;
-    }
+    [data-tilt]:hover .tilt-shine { opacity: 1; }
 
-    /* Marquee */
     @keyframes marquee {
       0% { transform: translateX(0); }
       100% { transform: translateX(-50%); }
@@ -138,15 +126,9 @@
     }
     .marquee-track:hover { animation-play-state: paused; }
 
-    /* Tabs */
-    .tab-panel { transition: opacity 0.28s ease, transform 0.28s ease; }
-    .tab-hidden { display: none; opacity: 0; transform: translateY(8px); }
-
-    /* Reveal */
     .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.65s ease, transform 0.65s ease; }
     .reveal.visible { opacity: 1; transform: translateY(0); }
 
-    /* FAQ */
     .faq-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; }
     .faq-item.open .faq-content { max-height: 220px; }
     .faq-item.open .faq-icon { transform: rotate(45deg); }
@@ -155,11 +137,10 @@
 </head>
 <body class="bg-brand-ice text-slate-800 antialiased selection:bg-sky-200 selection:text-brand-navy overflow-x-hidden">
 
-  <!-- Header translúcido sobre o azul -->
-  <header class="sticky top-0 z-50 bg-[#041230]/85 backdrop-blur-xl border-b border-white/10">
+  <header class="sticky top-0 z-50 bg-[#041230]/90 backdrop-blur-xl border-b border-white/10">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
       <a href="#" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-electric to-brand-royal flex items-center justify-center shadow-lg shadow-sky-500/25 group-hover:scale-105 transition-transform">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-brand-electric to-brand-royal flex items-center justify-center shadow-lg shadow-sky-500/25">
           <svg class="w-5 h-5 text-white" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.33-6-10a6 6 0 1112 0c0 4.67-6 10-6 10z" />
             <circle cx="12" cy="11" r="2" fill="currentColor" />
@@ -167,7 +148,7 @@
         </div>
         <div class="leading-tight">
           <span class="block font-display text-base font-extrabold tracking-tight text-white">Martins Turismo</span>
-          <span class="block text-[10px] font-bold text-sky-300 tracking-widest uppercase">Passageiros & Logística</span>
+          <span class="block text-[10px] font-bold text-sky-300 tracking-widest uppercase">Passageiros &amp; Logística</span>
         </div>
       </a>
 
@@ -183,15 +164,11 @@
         rel="noopener noreferrer"
         class="inline-flex items-center gap-2 bg-white text-brand-navy hover:bg-sky-50 text-sm font-bold px-4 sm:px-5 py-2.5 rounded-full transition-all shadow-lg"
       >
-        <svg class="w-4 h-4 text-brand-royal" fill="currentColor" viewBox="0 0 24 24">
-          <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.48 0 .12 5.36.12 11.94c0 2.1.55 4.15 1.6 5.96L0 24l6.28-1.65a11.9 11.9 0 005.78 1.48h.01c6.58 0 11.94-5.36 11.94-11.94 0-3.19-1.24-6.19-3.49-8.41zM12.06 21.8h-.01a9.87 9.87 0 01-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 01-1.51-5.24c0-5.45 4.44-9.88 9.89-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 012.89 6.98c0 5.45-4.44 9.86-9.89 9.86zm5.42-7.39c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.06 2.88 1.21 3.08.15.2 2.09 3.2 5.07 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35z"/>
-        </svg>
         <span>WhatsApp</span>
       </a>
     </div>
   </header>
 
-  <!-- Hero Cinematográfico -->
   <section class="hero-cinema text-white overflow-hidden">
     <div class="absolute inset-0 pointer-events-none">
       <img src="onibus.jpeg" alt="" class="w-full h-full object-cover object-center opacity-[0.14] scale-105 blur-[2px]" />
@@ -202,10 +179,10 @@
     <div class="aurora-orb-2 absolute top-10 -right-24 w-[420px] h-[420px] rounded-full bg-cyan-400/25 blur-[110px] pointer-events-none"></div>
     <div class="absolute inset-0 grid-lines pointer-events-none"></div>
 
-    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 pt-12 pb-20 sm:pt-16 sm:pb-24">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+    <div class="relative max-w-6xl mx-auto px-4 sm:px-6 pt-8 pb-16 sm:pt-16 sm:pb-24">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
         <div class="lg:col-span-6 text-center lg:text-left">
-          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass-hero text-sky-100 text-xs font-bold tracking-wider uppercase mb-6">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full glass-hero text-sky-100 text-xs font-bold tracking-wider uppercase mb-5">
             <span class="relative flex h-2 w-2">
               <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-300 opacity-75"></span>
               <span class="relative inline-flex rounded-full h-2 w-2 bg-sky-400"></span>
@@ -213,28 +190,30 @@
             Operação PI • PE • CE
           </div>
 
-          <h1 class="font-display text-4xl sm:text-5xl lg:text-[58px] font-extrabold tracking-tight leading-[1.04]">
+          <h1 class="font-display text-3xl sm:text-5xl lg:text-[58px] font-extrabold tracking-tight leading-[1.06]">
             A estrada que <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-300 via-cyan-200 to-teal-300">move negócios</span> e aproxima destinos.
           </h1>
 
-          <p class="mt-5 text-base sm:text-lg text-sky-100/85 max-w-lg mx-auto lg:mx-0 leading-relaxed">
+          <p class="mt-4 text-sm sm:text-lg text-sky-100/85 max-w-lg mx-auto lg:mx-0 leading-relaxed">
             Frota própria de alto padrão para passageiros e logística completa de mercadorias, volumes e caixas nas duas rotas.
           </p>
 
-          <div class="mt-8 inline-flex p-1.5 rounded-2xl glass-hero shadow-2xl">
+          <div class="mt-6 flex flex-wrap justify-center lg:justify-start gap-2 p-1.5 rounded-2xl glass-hero shadow-2xl">
             <button
+              type="button"
               id="tab-passagem"
-              onclick="switchTab('passagem')"
-              class="px-5 sm:px-6 py-3 rounded-xl text-sm font-bold transition-all bg-white text-brand-navy shadow-md"
+              data-tab="passagem"
+              class="tab-btn touch-manipulation cursor-pointer px-4 sm:px-6 py-3 rounded-xl text-sm font-bold transition-all bg-white text-brand-navy shadow-md"
             >
               Reservar Passagem
             </button>
             <button
+              type="button"
               id="tab-encomendas"
-              onclick="switchTab('encomendas')"
-              class="px-5 sm:px-6 py-3 rounded-xl text-sm font-bold transition-all text-sky-100 hover:text-white"
+              data-tab="encomendas"
+              class="tab-btn touch-manipulation cursor-pointer px-4 sm:px-6 py-3 rounded-xl text-sm font-bold transition-all text-sky-100 hover:text-white"
             >
-              Encomendas & Mercadorias
+              Encomendas &amp; Mercadorias
             </button>
           </div>
         </div>
@@ -243,19 +222,19 @@
           <div class="relative mx-auto max-w-lg lg:max-w-none">
             <div class="absolute -inset-4 bg-gradient-to-tr from-sky-500/40 via-blue-600/20 to-teal-400/35 blur-3xl rounded-[36px] pointer-events-none"></div>
 
-            <div data-tilt class="relative rounded-[30px] overflow-hidden border border-white/25 shadow-2xl bg-brand-deep">
+            <div data-tilt class="relative rounded-[28px] overflow-hidden border border-white/25 shadow-2xl bg-brand-deep">
               <img
                 src="onibus.jpeg"
                 alt="Ônibus Confort Buss da Martins Turismo"
-                class="w-full h-72 sm:h-[360px] object-cover object-center"
+                class="w-full h-52 sm:h-[360px] object-cover object-center"
               />
               <div class="tilt-shine absolute inset-0 pointer-events-none"></div>
               <div class="absolute inset-0 bg-gradient-to-t from-[#041230] via-[#041230]/15 to-transparent"></div>
 
-              <div class="absolute bottom-5 left-5 right-5 flex items-end justify-between">
+              <div class="absolute bottom-4 left-4 right-4 sm:bottom-5 sm:left-5 sm:right-5 flex items-end justify-between">
                 <div>
                   <p class="text-[11px] font-bold uppercase tracking-widest text-sky-300">Conforto de ponta a ponta</p>
-                  <p class="font-display text-xl font-extrabold text-white">Confort Buss • Martins Turismo</p>
+                  <p class="font-display text-lg sm:text-xl font-extrabold text-white">Confort Buss • Martins Turismo</p>
                 </div>
                 <span class="glass-hero px-3 py-1 rounded-lg text-[11px] font-extrabold text-white">DD</span>
               </div>
@@ -265,7 +244,7 @@
               <div class="w-9 h-9 rounded-xl bg-sky-400/20 border border-sky-300/30 flex items-center justify-center text-sky-200 font-extrabold text-sm">2</div>
               <div class="leading-tight">
                 <p class="text-xs font-extrabold text-white">Rotas Regulares</p>
-                <p class="text-[11px] text-sky-200/80">Moda Center & Fortaleza</p>
+                <p class="text-[11px] text-sky-200/80">Moda Center &amp; Fortaleza</p>
               </div>
             </div>
 
@@ -276,8 +255,8 @@
                 </svg>
               </div>
               <div class="leading-tight">
-                <p class="text-xs font-extrabold">Coleta & Entrega</p>
-                <p class="text-[11px] text-slate-500">Volumes & Caixas</p>
+                <p class="text-xs font-extrabold">Coleta &amp; Entrega</p>
+                <p class="text-[11px] text-slate-500">Volumes &amp; Caixas</p>
               </div>
             </div>
           </div>
@@ -285,9 +264,9 @@
       </div>
 
       <!-- Cards Dinâmicos -->
-      <div class="mt-14">
-        <div id="panel-passagem" class="tab-panel grid grid-cols-1 md:grid-cols-2 gap-5">
-          <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-7 shadow-premium border border-white/70 hover:-translate-y-1 transition-all flex flex-col justify-between">
+      <div class="mt-10 sm:mt-14">
+        <div id="panel-passagem" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-7 shadow-premium border border-white/70 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-4">
                 <span class="text-xs font-bold uppercase tracking-wider text-brand-royal bg-blue-50 px-3 py-1 rounded-full">Rota 01 • Polo de Compras</span>
@@ -300,13 +279,13 @@
               href="https://wa.me/5589981063984?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20datas%20e%20reservar%20passagem%20na%20rota%20S%C3%A3o%20Raimundo%20Nonato%20%E2%86%94%20Toritama%20%2F%20Santa%20Cruz%20do%20Capibaribe%20(Moda%20Center)."
               target="_blank"
               rel="noopener noreferrer"
-              class="btn-shimmer mt-6 w-full inline-flex items-center justify-center bg-gradient-to-r from-brand-royal to-brand-electric hover:from-brand-navy hover:to-brand-royal text-white font-bold text-sm py-3.5 px-5 rounded-xl transition-all shadow-md"
+              class="btn-shimmer mt-6 w-full inline-flex items-center justify-center bg-gradient-to-r from-brand-royal to-brand-electric text-white font-bold text-sm py-3.5 px-5 rounded-xl shadow-md"
             >
               Consultar passagem →
             </a>
           </div>
 
-          <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-7 shadow-premium border border-white/70 hover:-translate-y-1 transition-all flex flex-col justify-between">
+          <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-7 shadow-premium border border-white/70 flex flex-col justify-between">
             <div>
               <div class="flex items-center justify-between mb-4">
                 <span class="text-xs font-bold uppercase tracking-wider text-brand-teal bg-teal-50 px-3 py-1 rounded-full">Rota 02 • Linha Fortaleza</span>
@@ -316,4 +295,295 @@
               <p class="mt-2 text-sm text-slate-600">Linha regular de ida e volta entre o Piauí e a capital cearense.</p>
             </div>
             <a
-              href="
+              href="https://wa.me/5589981063984?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20hor%C3%A1rios%20e%20reservar%20passagem%20na%20rota%20S%C3%A3o%20Raimundo%20Nonato%20%E2%86%94%20Fortaleza%20(CE)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-shimmer mt-6 w-full inline-flex items-center justify-center bg-brand-navy text-white font-bold text-sm py-3.5 px-5 rounded-xl shadow-md"
+            >
+              Consultar passagem →
+            </a>
+          </div>
+        </div>
+
+        <div id="panel-encomendas" class="hidden grid-cols-1 md:grid-cols-2 gap-5">
+          <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-7 shadow-premium border border-white/70 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-royal bg-blue-50 px-3 py-1 rounded-full">Coleta &amp; Entrega</span>
+                <span class="text-xs font-semibold text-slate-400">Volumes &amp; Caixas</span>
+              </div>
+              <h3 class="font-display text-xl font-extrabold text-brand-navy">SRN ↔ Toritama / Santa Cruz</h3>
+              <p class="mt-2 text-sm text-slate-600">Trazemos e levamos mercadorias, volumes e caixas do <strong>Moda Center</strong> e Toritama (via Petrolina).</p>
+            </div>
+            <a
+              href="https://wa.me/5589981063984?text=Ol%C3%A1!%20Quero%20enviar%20ou%20trazer%20mercadorias%20(volumes%2Fcaixas)%20na%20rota%20S%C3%A3o%20Raimundo%20Nonato%20%E2%86%94%20Toritama%20%2F%20Santa%20Cruz%20(Moda%20Center)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-shimmer mt-6 w-full inline-flex items-center justify-center bg-gradient-to-r from-brand-royal to-brand-electric text-white font-bold text-sm py-3.5 px-5 rounded-xl shadow-md"
+            >
+              Solicitar coleta / envio →
+            </a>
+          </div>
+
+          <div class="bg-white text-slate-800 rounded-3xl p-6 sm:p-7 shadow-premium border border-white/70 flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between mb-4">
+                <span class="text-xs font-bold uppercase tracking-wider text-brand-teal bg-teal-50 px-3 py-1 rounded-full">Coleta &amp; Entrega</span>
+                <span class="text-xs font-semibold text-slate-400">Volumes &amp; Caixas</span>
+              </div>
+              <h3 class="font-display text-xl font-extrabold text-brand-navy">São Raimundo Nonato ↔ Fortaleza</h3>
+              <p class="mt-2 text-sm text-slate-600">Trazemos e levamos mercadorias, volumes e caixas entre São Raimundo Nonato e Fortaleza com o mesmo sistema logístico.</p>
+            </div>
+            <a
+              href="https://wa.me/5589981063984?text=Ol%C3%A1!%20Quero%20enviar%20ou%20trazer%20mercadorias%20(volumes%2Fcaixas)%20na%20rota%20S%C3%A3o%20Raimundo%20Nonato%20%E2%86%94%20Fortaleza%20(CE)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-shimmer mt-6 w-full inline-flex items-center justify-center bg-brand-navy text-white font-bold text-sm py-3.5 px-5 rounded-xl shadow-md"
+            >
+              Solicitar coleta / envio →
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="bg-brand-deep border-y border-white/10 py-3.5 overflow-hidden">
+    <div class="marquee-track text-xs sm:text-sm font-bold uppercase tracking-widest text-sky-200/90 flex items-center gap-10">
+      <span>São Raimundo Nonato • PI</span><span class="text-sky-400">✦</span>
+      <span>Petrolina • PE (Passagem)</span><span class="text-sky-400">✦</span>
+      <span>Toritama • PE</span><span class="text-sky-400">✦</span>
+      <span>Santa Cruz do Capibaribe • Moda Center</span><span class="text-sky-400">✦</span>
+      <span>Fortaleza • CE</span><span class="text-sky-400">✦</span>
+      <span>Coleta &amp; Entrega • Volumes &amp; Caixas</span><span class="text-sky-400">✦</span>
+      <span>São Raimundo Nonato • PI</span><span class="text-sky-400">✦</span>
+      <span>Petrolina • PE (Passagem)</span><span class="text-sky-400">✦</span>
+      <span>Toritama • PE</span><span class="text-sky-400">✦</span>
+      <span>Santa Cruz do Capibaribe • Moda Center</span><span class="text-sky-400">✦</span>
+      <span>Fortaleza • CE</span><span class="text-sky-400">✦</span>
+      <span>Coleta &amp; Entrega • Volumes &amp; Caixas</span><span class="text-sky-400">✦</span>
+    </div>
+  </div>
+
+  <section id="rotas" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 sm:py-20 reveal">
+    <div class="max-w-2xl mb-10">
+      <span class="text-xs font-bold uppercase tracking-widest text-brand-royal">Operação Estruturada</span>
+      <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy tracking-tight mt-2">
+        Duas rotas independentes, o mesmo padrão de excelência.
+      </h2>
+      <p class="mt-3 text-slate-600">Tanto para viajar quanto para trazer e levar mercadorias, volumes e caixas.</p>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="bg-white rounded-[28px] border border-blue-100 shadow-premium p-7 sm:p-9">
+        <div class="flex items-center justify-between mb-6">
+          <span class="text-xs font-bold uppercase tracking-wider text-brand-royal bg-blue-50 px-3 py-1 rounded-full">Rota 01 • Ida e Volta</span>
+          <span class="text-xs font-bold text-slate-400">PI ↔ PE</span>
+        </div>
+        <h3 class="font-display text-2xl font-extrabold text-brand-navy mb-6">Polo de Compras</h3>
+        <ol class="relative border-l-2 border-brand-royal/25 ml-3 space-y-5 mb-7">
+          <li class="ml-6"><span class="absolute -left-[9px] w-4 h-4 rounded-full bg-brand-navy ring-4 ring-white"></span><p class="font-bold text-brand-navy text-sm">São Raimundo Nonato — PI</p><p class="text-xs text-slate-500">Base / Saída e retorno</p></li>
+          <li class="ml-6"><span class="absolute -left-[9px] w-4 h-4 rounded-full bg-white border-2 border-brand-electric ring-4 ring-white"></span><p class="font-semibold text-slate-800 text-sm">Petrolina — PE</p><p class="text-xs text-brand-electric font-semibold">Ponto de passagem na rota</p></li>
+          <li class="ml-6"><span class="absolute -left-[9px] w-4 h-4 rounded-full bg-brand-electric ring-4 ring-white"></span><p class="font-bold text-brand-navy text-sm">Toritama — PE</p><p class="text-xs text-slate-500">Polo têxtil</p></li>
+          <li class="ml-6"><span class="absolute -left-[9px] w-4 h-4 rounded-full bg-brand-royal ring-4 ring-white"></span><p class="font-bold text-brand-navy text-sm">Santa Cruz do Capibaribe — PE</p><p class="text-xs text-slate-500">Moda Center</p></li>
+        </ol>
+        <div class="p-4 rounded-2xl bg-blue-50/70 border border-blue-100 text-xs text-slate-700 font-medium">
+          <strong class="text-brand-navy">Serviços ativos:</strong> Passageiros + Coleta &amp; Entrega de mercadorias, volumes e caixas (ida e volta).
+        </div>
+      </div>
+
+      <div class="bg-white rounded-[28px] border border-blue-100 shadow-premium p-7 sm:p-9 flex flex-col justify-between">
+        <div>
+          <div class="flex items-center justify-between mb-6">
+            <span class="text-xs font-bold uppercase tracking-wider text-brand-teal bg-teal-50 px-3 py-1 rounded-full">Rota 02 • Ida e Volta</span>
+            <span class="text-xs font-bold text-slate-400">PI ↔ CE</span>
+          </div>
+          <h3 class="font-display text-2xl font-extrabold text-brand-navy mb-6">Linha Fortaleza</h3>
+          <ol class="relative border-l-2 border-brand-teal/35 ml-3 space-y-10 mb-7">
+            <li class="ml-6"><span class="absolute -left-[9px] w-4 h-4 rounded-full bg-brand-navy ring-4 ring-white"></span><p class="font-bold text-brand-navy text-sm">São Raimundo Nonato — PI</p><p class="text-xs text-slate-500">Base / Saída e retorno</p></li>
+            <li class="ml-6"><span class="absolute -left-[9px] w-4 h-4 rounded-full bg-brand-teal ring-4 ring-white"></span><p class="font-bold text-brand-navy text-sm">Fortaleza — CE</p><p class="text-xs text-slate-500">Ida e volta (passageiros e logística)</p></li>
+          </ol>
+        </div>
+        <div class="p-4 rounded-2xl bg-teal-50/70 border border-teal-100 text-xs text-slate-700 font-medium">
+          <strong class="text-brand-navy">Serviços ativos:</strong> Passageiros + Coleta &amp; Entrega de mercadorias, volumes e caixas (ida e volta).
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="estrutura" class="max-w-6xl mx-auto px-4 sm:px-6 pb-16 sm:pb-20 reveal">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div class="md:col-span-2 bg-gradient-to-br from-brand-navy to-brand-deep text-white rounded-[28px] p-8 sm:p-10 shadow-premium flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-sky-300">Logística Sem Burocracia</span>
+          <h3 class="font-display text-2xl sm:text-3xl font-extrabold mt-2 leading-tight">
+            Trazemos e levamos sua mercadoria com a mesma agilidade nas duas linhas.
+          </h3>
+          <p class="mt-3 text-sm sm:text-base text-sky-100/80 max-w-xl">
+            Atendimento separado para passageiros e lojistas — sem filas de mensagem misturada e direto com quem organiza o embarque e a carga.
+          </p>
+        </div>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <span class="glass-hero px-3.5 py-2 rounded-xl text-xs font-semibold">✓ Coleta &amp; Entrega</span>
+          <span class="glass-hero px-3.5 py-2 rounded-xl text-xs font-semibold">✓ Volumes &amp; Caixas</span>
+          <span class="glass-hero px-3.5 py-2 rounded-xl text-xs font-semibold">✓ Frota Própria</span>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-[28px] border border-blue-100 shadow-premium p-8 flex flex-col justify-between">
+        <div>
+          <h3 class="font-display text-xl font-extrabold text-brand-navy">Fale direto agora</h3>
+          <p class="text-sm text-slate-600 mt-2">Resposta rápida para reservas, horários e cotações de frete pelo WhatsApp oficial.</p>
+        </div>
+        <a
+          href="https://wa.me/5589981063984?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Martins%20Turismo%20e%20preciso%20de%20atendimento."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mt-6 w-full inline-flex items-center justify-center bg-brand-electric hover:bg-brand-royal text-white font-bold text-sm py-3 rounded-xl transition-colors"
+        >
+          (89) 98106-3984 →
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="max-w-3xl mx-auto px-4 sm:px-6 pb-20 reveal">
+    <div class="text-center mb-10">
+      <h2 class="font-display text-3xl font-extrabold text-brand-navy tracking-tight">Dúvidas frequentes</h2>
+    </div>
+    <div class="space-y-3">
+      <div class="faq-item bg-white rounded-2xl border border-blue-100 shadow-sm overflow-hidden">
+        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-brand-navy text-sm sm:text-base">
+          <span>Como funciona o envio de mercadorias nas duas rotas?</span>
+          <span class="faq-icon text-brand-royal text-xl font-light leading-none">+</span>
+        </button>
+        <div class="faq-content">
+          <p class="px-6 pb-4 text-sm text-slate-600">Tanto em São Raimundo Nonato ↔ Toritama/Santa Cruz (Moda Center) quanto em São Raimundo Nonato ↔ Fortaleza, realizamos coleta e entrega de volumes e caixas — trazendo e levando mercadorias.</p>
+        </div>
+      </div>
+      <div class="faq-item bg-white rounded-2xl border border-blue-100 shadow-sm overflow-hidden">
+        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-brand-navy text-sm sm:text-base">
+          <span>Como faço para reservar minha passagem?</span>
+          <span class="faq-icon text-brand-royal text-xl font-light leading-none">+</span>
+        </button>
+        <div class="faq-content">
+          <p class="px-6 pb-4 text-sm text-slate-600">Selecione a aba "Reservar Passagem" no topo da página, escolha a rota desejada e envie a mensagem já pronta no WhatsApp.</p>
+        </div>
+      </div>
+      <div class="faq-item bg-white rounded-2xl border border-blue-100 shadow-sm overflow-hidden">
+        <button type="button" onclick="toggleFaq(this)" class="w-full px-6 py-4 text-left flex items-center justify-between font-bold text-brand-navy text-sm sm:text-base">
+          <span>Vocês passam em Petrolina (PE)?</span>
+          <span class="faq-icon text-brand-royal text-xl font-light leading-none">+</span>
+        </button>
+        <div class="faq-content">
+          <p class="px-6 pb-4 text-sm text-slate-600">Sim, Petrolina (PE) é ponto de passagem na rota São Raimundo Nonato ↔ Toritama / Santa Cruz do Capibaribe. Consulte disponibilidade no WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-brand-navy text-white border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 py-10 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+      <div>
+        <p class="font-display font-extrabold text-base tracking-tight">Martins Turismo</p>
+        <p class="text-xs text-sky-200/80 mt-0.5">Passageiros &amp; Logística • (89) 98106-3984</p>
+      </div>
+      <div class="text-xs text-sky-200/70">
+        Desenvolvido por <span class="text-white font-semibold">Henrry Lab</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function switchTab(tab) {
+      const btnPassagem = document.getElementById('tab-passagem');
+      const btnEncomendas = document.getElementById('tab-encomendas');
+      const panelPassagem = document.getElementById('panel-passagem');
+      const panelEncomendas = document.getElementById('panel-encomendas');
+
+      const isPassagem = tab === 'passagem';
+
+      btnPassagem.classList.toggle('bg-white', isPassagem);
+      btnPassagem.classList.toggle('text-brand-navy', isPassagem);
+      btnPassagem.classList.toggle('shadow-md', isPassagem);
+      btnPassagem.classList.toggle('text-sky-100', !isPassagem);
+
+      btnEncomendas.classList.toggle('bg-white', !isPassagem);
+      btnEncomendas.classList.toggle('text-brand-navy', !isPassagem);
+      btnEncomendas.classList.toggle('shadow-md', !isPassagem);
+      btnEncomendas.classList.toggle('text-sky-100', isPassagem);
+
+      panelPassagem.classList.toggle('hidden', !isPassagem);
+      panelPassagem.classList.toggle('grid', isPassagem);
+      panelEncomendas.classList.toggle('hidden', isPassagem);
+      panelEncomendas.classList.toggle('grid', !isPassagem);
+
+      if (typeof gtag === 'function') {
+        gtag('event', 'troca_aba', { aba: tab });
+      }
+    }
+
+    document.querySelectorAll('.tab-btn').forEach((btn) => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    function toggleFaq(button) {
+      button.closest('.faq-item').classList.toggle('open');
+    }
+
+    document.addEventListener('click', (event) => {
+      const link = event.target.closest('a[href*="wa.me/5589981063984"]');
+      if (!link) return;
+
+      const url = new URL(link.href);
+      const texto = decodeURIComponent(url.searchParams.get('text') || '').toLowerCase();
+      const categoria = texto.includes('mercadorias') || texto.includes('coleta')
+        ? 'encomendas'
+        : 'passagem';
+      const rota = texto.includes('fortaleza')
+        ? 'fortaleza'
+        : 'moda_center_toritama';
+
+      if (typeof gtag === 'function') {
+        gtag('event', 'whatsapp_click', {
+          event_category: categoria,
+          event_label: rota,
+          transport_type: 'beacon',
+        });
+      }
+    });
+
+    const tiltCard = document.querySelector('[data-tilt]');
+    if (tiltCard && window.matchMedia('(pointer: fine)').matches) {
+      const shine = tiltCard.querySelector('.tilt-shine');
+      tiltCard.style.transformStyle = 'preserve-3d';
+      tiltCard.style.transition = 'transform 180ms ease-out';
+
+      tiltCard.addEventListener('mousemove', (e) => {
+        const r = tiltCard.getBoundingClientRect();
+        const x = e.clientX - r.left;
+        const y = e.clientY - r.top;
+        const px = x / r.width - 0.5;
+        const py = y / r.height - 0.5;
+        tiltCard.style.transform = `perspective(1100px) rotateX(${(-py * 12).toFixed(2)}deg) rotateY(${(px * 14).toFixed(2)}deg) scale3d(1.02, 1.02, 1.02)`;
+        if (shine) {
+          shine.style.setProperty('--shine-x', `${((x / r.width) * 100).toFixed(1)}%`);
+          shine.style.setProperty('--shine-y', `${((y / r.height) * 100).toFixed(1)}%`);
+        }
+      });
+
+      tiltCard.addEventListener('mouseleave', () => {
+        tiltCard.style.transform = 'perspective(1100px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
+      });
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) entry.target.classList.add('visible');
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
